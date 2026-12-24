@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy — Dailymettle | 75 Hard Challenge Tracker</title>
-    <meta name="description" content="Privacy Policy for Dailymettle, the offline-first 75 Hard Challenge tracker. Learn what data we process, encryption, cloud backup, and your rights.">
+    <title>Privacy Policy — Daily Mettle</title>
+    <meta name="description" content="Privacy Policy for Daily Mettle, the offline-first habit and challenge tracker. Learn what data we process, encryption, cloud backup, and your rights.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#FFA726">
-    <meta property="og:title" content="Dailymettle Privacy Policy">
-    <meta property="og:description" content="How Dailymettle handles your data: offline-first, encrypted cloud backup, and your privacy rights.">
+    <meta property="og:title" content="Daily Mettle Privacy Policy">
+    <meta property="og:description" content="How Daily Mettle handles your data: offline-first, encrypted cloud backup, and your privacy rights.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dailymettle.web.app/privacy.html">
-    <meta property="og:site_name" content="Dailymettle">
+    <meta property="og:site_name" content="Daily Mettle">
     <link rel="canonical" href="https://dailymettle.web.app/privacy.html">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23FFA726'/><text x='50' y='62' text-anchor='middle' font-family='Arial,sans-serif' font-weight='bold' font-size='42' fill='white'>75</text></svg>">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23FFA726'/><text x='50' y='62' text-anchor='middle' font-family='Arial,sans-serif' font-weight='bold' font-size='32' fill='white'>DM</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -82,7 +82,7 @@
 </head>
 <body>
     <nav class="nav">
-        <a href="/" class="nav-logo"><span class="nav-logo-icon">75</span> Dailymettle</a>
+        <a href="/" class="nav-logo"><span class="nav-logo-icon">DM</span> Daily Mettle</a>
         <a href="/" class="nav-back">← Back to Home</a>
     </nav>
 
@@ -90,14 +90,14 @@
         <div class="container">
             <span class="badge">PRIVACY POLICY</span>
             <h1>Privacy Policy</h1>
-            <p class="updated">Last updated: September 27, 2026</p>
+            <p class="updated">Last updated: December 24, 2026</p>
         </div>
     </header>
 
     <main class="container doc-body">
         <div class="callout">
             <span class="ico">🔒</span>
-            <p><strong>Offline-first by design.</strong> Dailymettle works fully offline without an account. Cloud backup and accountability-partner features are optional, and your progress data is encrypted with AES-256 on your device before it is ever uploaded.</p>
+            <p><strong>Offline-first by design.</strong> Daily Mettle works fully offline without an account. Cloud backup and partner features are optional, and your backups are encrypted before upload.</p>
         </div>
 
         <div class="toc">
@@ -109,6 +109,7 @@
                 <li><a href="#backup">Encrypted cloud backup</a></li>
                 <li><a href="#partners">Accountability partners</a></li>
                 <li><a href="#photos">Photos</a></li>
+                <li><a href="#ai">Optional AI text cleanup</a></li>
                 <li><a href="#analytics">Analytics &amp; crash reporting</a></li>
                 <li><a href="#notifications">Notifications</a></li>
                 <li><a href="#permissions">Permissions</a></li>
@@ -123,33 +124,27 @@
 
         <section id="overview">
             <h2>1. Overview</h2>
-            <p>Dailymettle ("we", "us", "the app") is a habit and challenge tracker built for the 75 Hard Challenge. This policy explains what data we process, why, and the choices you have. The app is designed to work offline first — cloud features are optional and only active when you sign in.</p>
+            <p>Daily Mettle is a habit and challenge tracker. This policy explains what data we process, why, and the choices you have. We designed the app to work offline first — cloud features are optional and only active when you sign in.</p>
         </section>
 
         <section id="on-device">
             <h2>2. Data Stored on Your Device</h2>
-            <p>By default, your challenges, daily progress, streaks, journal notes, task notes, and photos are stored locally on your device using an on-device database. If you never sign in, this data stays on your device and is not transmitted to us.</p>
+            <p>By default, your challenges, daily progress, journal notes, task notes, and photos are stored locally on your device using an on-device database. If you never sign in, this data stays on your device.</p>
         </section>
 
         <section id="account">
             <h2>3. Account &amp; Sign-In</h2>
-            <p>If you enable cloud backup or the accountability-partner features, you sign in with Google or email. We process your account identifier (UID), email address, display name, and profile photo to authenticate you and to enable partner features. Authentication is provided by <strong>Firebase Authentication</strong> (Google).</p>
+            <p>If you enable cloud backup or the accountability partner features, you sign in with Apple or Google. We process your account identifier, email address, and display name to authenticate you and to enable partner features. Sign in with Apple can hide your email address using Apple’s private relay. Authentication is provided by <strong>Firebase Authentication</strong> (Google).</p>
         </section>
 
         <section id="backup">
-            <h2>4. Encrypted Cloud Backup (Optional)</h2>
-            <p>When you enable cloud backup, your challenge sessions, daily progress, journal notes, task notes, and regular tasks are <strong>encrypted on your device using AES-256-GCM authenticated encryption before being uploaded</strong> to <strong>Firebase Firestore</strong>. They are stored there only as encrypted content.</p>
-            <ul>
-                <li>The encryption key is derived from your account identifier (using HKDF-SHA256) so that only your account can restore and decrypt your backup after a reinstall — this supports restore, access, and accountability.</li>
-                <li>Access to your backup is additionally restricted to your account by Firebase security rules.</li>
-                <li>A small amount of data is stored in readable form by design so cross-user and lookup features work: your profile (name, email, photo), aggregate progress counts (no task details), and partnership records.</li>
-            </ul>
-            <p>If you do not enable backup, no progress data leaves your device.</p>
+            <h2>4. Cloud Backup (Optional)</h2>
+            <p>When cloud backup is enabled, your task names, journal notes, and progress are encrypted on your device using AES-256 before being uploaded to Firebase Firestore, where they are stored as encrypted content. New backups use a random key held in the device secure storage (iOS Keychain or Android secure storage), while older backups may use the legacy account-derived migration format. If you uninstall the app, secure-storage keys may be removed; export a recovery key when that feature is available before relying on restore after reinstall. If you do not enable backup, no full backup data leaves your device. Note: if you use the accountability partner feature, limited progress and task data is shared separately with your partners as described below, regardless of the backup setting.</p>
         </section>
 
         <section id="partners">
             <h2>5. Accountability Partners (Optional)</h2>
-            <p>If you invite or accept a partner, limited information is shared to make the feature work: your display name, aggregate progress counts, the task names you choose to share, and any photo proof you submit for review. Partners can approve or reject the tasks you assign to each other. Please do not include sensitive personal information in task names, notes, or photos.</p>
+            <p>If you use accountability partners, limited information is shared to make the feature work: your display name, aggregate progress counts, the task names you choose to share, and any photo proof you submit for review. Partners can approve or reject the tasks you assign to each other. Do not share sensitive personal information in task names, notes, or photos.</p>
         </section>
 
         <section id="photos">
@@ -157,78 +152,87 @@
             <p>When you attach a photo as task proof or a custom task icon, the image is taken from your camera or photo library with your permission. Photos attached to accountability tasks are uploaded to our media hosting provider (<strong>Cloudinary</strong>) so your partner can review them. These photos are not encrypted; please avoid including sensitive information in them.</p>
         </section>
 
+        <section id="ai">
+            <h2>7. Optional AI Text Cleanup</h2>
+            <p>If you tap Tron AI while writing a journal entry, the text in that field is sent to NVIDIA’s hosted AI service so grammar and punctuation can be cleaned up. We do not send your name, email, or account identifier with that request. Tron AI runs only after you tap the button, and only after you agree to this sharing the first time. You can keep typing or dictating without using Tron AI.</p>
+        </section>
+
         <section id="analytics">
-            <h2>7. Analytics &amp; Crash Reporting</h2>
-            <p>We use <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to understand aggregate usage patterns and diagnose crashes so we can improve stability. This may include app opens, feature usage, task and challenge activity, device model, and crash diagnostics. We do not use this data to track you across other companies' apps or websites.</p>
+            <h2>8. Analytics &amp; Crash Reporting</h2>
+            <p>We use Firebase Analytics and Firebase Crashlytics to understand usage patterns and to diagnose crashes so we can improve stability. Analytics events may include app opens, coarse retention day buckets, and aggregate feature usage. We do not send challenge titles, task names, journal text, notes, or other user-entered content to Analytics. This data is associated with your app installation for analysis but is not used to track you across other companies’ apps or websites.</p>
         </section>
 
         <section id="notifications">
-            <h2>8. Notifications</h2>
+            <h2>9. Notifications</h2>
             <p>With your permission, the app schedules local reminders and may receive push notifications via <strong>Firebase Cloud Messaging</strong> to remind you about your tasks and partner activity. You can disable notifications at any time in your device settings.</p>
         </section>
 
         <section id="permissions">
-            <h2>9. Permissions We Request</h2>
+            <h2>10. Permissions We Request</h2>
             <ul>
-                <li><strong>Notifications</strong> — to send reminders.</li>
-                <li><strong>Camera &amp; Photo Library</strong> — to attach photo proof or custom task icons (optional).</li>
-                <li><strong>Internet</strong> — for cloud backup, partner features, notifications, and motivational quotes.</li>
+                <li><strong>Notifications</strong> — to send reminders</li>
+                <li><strong>Camera &amp; Photo Library</strong> — to attach photo proof or custom task icons (optional)</li>
+                <li><strong>Internet</strong> — for cloud backup, partner features, notifications, and motivational quotes</li>
             </ul>
             <p>Each permission is used only for its stated purpose, and the photo/camera permissions are only requested when you use those features.</p>
         </section>
 
         <section id="third-party">
-            <h2>10. Third-Party Services</h2>
+            <h2>11. Third-Party Services</h2>
             <p>We rely on:</p>
             <ul>
                 <li>Firebase Authentication, Firestore, Analytics, Crashlytics, and Cloud Messaging (Google)</li>
+                <li>Sign in with Apple, when you choose that login option</li>
                 <li>Cloudinary for hosting photos you attach to tasks</li>
+                <li>NVIDIA NIM, only when you choose Tron AI to clean up journal text</li>
                 <li>A public quotes API for motivational quotes</li>
             </ul>
-            <p>Google processes data under its own privacy policy. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+            <p>Google processes data under its own privacy policy. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. Apple processes Sign in with Apple under Apple’s privacy policy. NVIDIA processes Tron AI requests under its own terms.</p>
         </section>
 
         <section id="retention">
-            <h2>11. Data Retention &amp; Deletion</h2>
-            <p>Local data is removed when you uninstall the app. If you used cloud backup, you can request deletion of your account and associated cloud data by contacting us at the address below; we will delete your backup and account records.</p>
+            <h2>12. Data Retention &amp; Deletion</h2>
+            <p>Local data is removed when you uninstall the app. If you created an account, you can permanently delete it in the app from Profile or Settings → Delete Account. That flow removes your sign-in record, cloud backup, partner connections, and photos stored for the account. You can also contact us at the address below if you need help.</p>
         </section>
 
         <section id="rights">
-            <h2>12. Your Rights</h2>
+            <h2>13. Your Rights</h2>
+            <p>You can:</p>
             <ul>
-                <li>Use the app fully offline without signing in.</li>
-                <li>Export your data as JSON from Settings.</li>
-                <li>Disable notifications and photo permissions in device settings.</li>
-                <li>Request access to or deletion of your cloud data.</li>
+                <li>Use the app fully offline without signing in</li>
+                <li>Export your data as JSON from Settings</li>
+                <li>Disable notifications and photo permissions in device settings</li>
+                <li>Delete your account in the app from Profile or Settings</li>
+                <li>Request access to your cloud data</li>
             </ul>
         </section>
 
         <section id="children">
-            <h2>13. Children's Privacy</h2>
+            <h2>14. Children's Privacy</h2>
             <p>This app is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
         </section>
 
         <section id="changes">
-            <h2>14. Changes to This Policy</h2>
-            <p>We may update this policy from time to time. Material changes will be posted here and in the app with an updated date.</p>
+            <h2>15. Changes to This Policy</h2>
+            <p>We may update this policy from time to time. Material changes will be posted in the app with an updated date.</p>
         </section>
 
         <section id="contact">
-            <h2>15. Contact</h2>
-            <p>For privacy questions or data-deletion requests, contact us at <a href="mailto:dailymettle@gmail.com">dailymettle@gmail.com</a>.</p>
+            <h2>16. Contact</h2>
+            <p>For privacy questions or data deletion requests, contact us at <a href="mailto:thecodershub.tech@gmail.com">thecodershub.tech@gmail.com</a>.</p>
         </section>
     </main>
 
     <footer class="footer">
         <div class="footer-inner">
-            <div class="footer-brand"><div class="footer-brand-icon">75</div> Dailymettle</div>
+            <div class="footer-brand"><div class="footer-brand-icon">DM</div> Daily Mettle</div>
             <ul class="footer-links">
                 <li><a href="/">Home</a></li>
                 <li><a href="/support.html">Support</a></li>
                 <li><a href="/terms.html">Terms</a></li>
                 <li><a href="/privacy.html">Privacy</a></li>
             </ul>
-            <div class="footer-copy">© 2025–2026 Dailymettle. Built with discipline.</div>
+            <div class="footer-copy">© 2025–2026 Daily Mettle. Built with discipline.</div>
         </div>
     </footer>
 </body>
